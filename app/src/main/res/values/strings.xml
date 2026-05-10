@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ADR58_NguyenDucManh_Day3</string>
+    <string name="profile_name">Nguyễn Đức Mạnh</string>
+    <string name="follow_info">9,8K người theo dõi • 133 đang theo dõi</string>
+    <string name="btn_dashboard">Bảng điều khiển</string>
+    <string name="btn_reel">Tạo thước phim</string>
+    <string name="detail_page">Trang cá nhân · Người của công chúng</string>
+    <string name="detail_instagram">dmanhh63.hiii_ · 12 người theo dõi (+2 liên kết)</string>
+    <string name="detail_joined">Tham gia vào Tháng 8 năm 2017</string>
+</resources>
